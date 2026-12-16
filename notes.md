@@ -1,5 +1,5 @@
-Caseroom v6: build your own game room
+Caseroom v7: paint can be bought again, Portal cube fixed
 
-Your game room starts empty, with every game in your bag (A to Z): put up shelves and right-click one to fill it. A simpler Decorate panel (no Items tab). Caseroom Video has closed: the Game Shop sells new games and the cinema shows your videos. Coins buy everything now: furniture, paint, themes, game props and cinema tickets. Also in this update: the Game Shop, the Game Props department store, a bigger city with side streets, and fixes for opening, carrying and placing game cases.
+Paint pots in the Paint & DIY shop can be bought again (clicks hit their shelf before). Props from Source games, such as Portal's cube on the lab cube seat, were drawn inside out: they look right now. The coins at the top update straight after you buy something.
 
 Download **Caseroom.exe** and run it. It keeps itself up to date: new versions download in the background and install when you quit.
