@@ -1,5 +1,5 @@
-Caseroom v12: Game Shop ground floor rows for every store, stairs in a corner (#15)
+Merge pull request #16 from be-smiley2/claude/magical-goodall-1vtk37
 
-Game Shop ground floor: rows for Steam, GOG, Epic and EA; stairs moved to a corner
+Railway: bends before both turnarounds, tidier underground stations
 
 Download **Caseroom.exe** and run it. It keeps itself up to date: new versions download in the background and install when you quit.
