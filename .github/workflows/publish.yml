@@ -1,0 +1,24 @@
+# Copied to the "build" branch of the releases repo by tools/release.sh.
+# Each push there becomes a release with Caseroom.exe, which the game downloads as its update.
+name: Publish release
+on:
+  push:
+    branches: [build]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish Caseroom.exe
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(cat version.txt)
+          if gh release view "v$v" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "v$v is already released"; exit 0
+          fi
+          unzip -o Caseroom.zip
+          gh release create "v$v" Caseroom.exe --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Caseroom v$v" --notes-file notes.md
