@@ -1,5 +1,5 @@
-Merge pull request #6 from be-smiley2/claude/magical-goodall-1vtk37
+Merge pull request #7 from be-smiley2/claude/magical-goodall-1vtk37
 
-Play your own videos (MKV, MP4, AVI…) in the video shop
+City shops as rooms, hotbar buying, rideable train and a cinema
 
 Download **Caseroom.exe** and run it. It keeps itself up to date: new versions download in the background and install when you quit.
