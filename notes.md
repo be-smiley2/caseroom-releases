@@ -1,5 +1,5 @@
-Caseroom v7: paint can be bought again, Portal cube fixed
+Caseroom v8: your own railway, a bigger city, minigames, carrier bags and controller support (#11)
 
-Paint pots in the Paint & DIY shop can be bought again (clicks hit their shelf before). Props from Source games, such as Portal's cube on the lab cube seat, were drawn inside out: they look right now. The coins at the top update straight after you buy something.
+Merge pull request #11 from be-smiley2/claude/magical-goodall-1vtk37
 
 Download **Caseroom.exe** and run it. It keeps itself up to date: new versions download in the background and install when you quit.
